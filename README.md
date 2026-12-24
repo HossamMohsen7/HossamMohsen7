@@ -1,82 +1,77 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="whoami: Hossam Mohsen, Software Engineer" width="900" />
-
-<br/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=760&lines=I+build+across+the+stack+and+lead+the+teams+around+it.;16%2B+production+systems.+5%2C000%2B+users.;Founder+%C2%B7+Webmaster+%C2%B7+Teaching+Assistant.;ALLaM+Challenge+national+finalist." alt="Typing SVG" />
-</a>
+<img src="assets/hero.svg" alt="Terminal running whoami: Hossam Mohsen, software engineer with a backend focus, Egypt. Open to software roles (remote or onsite), freelance work and mentoring." width="720" />
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hossammohsen-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hossammohsen)
-[![Email](https://img.shields.io/badge/Email-hossam@hossamohsen.me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hossam@hossamohsen.me)
-[![Twitter](https://img.shields.io/badge/Twitter-@HossamMohsen77-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/HossamMohsen77)
-[![npm](https://img.shields.io/badge/npm-zod--express--validator-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/zod-express-validator)
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy_me_a_coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/hossammohsen)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hossammohsen-0A66C2?style=for-the-badge)](https://linkedin.com/in/hossammohsen)
+[![Email](https://img.shields.io/badge/Email-hossam@hossamohsen.me-EA4335?style=for-the-badge)](mailto:hossam@hossamohsen.me)
+[![Twitter](https://img.shields.io/badge/Twitter-@HossamMohsen77-1DA1F2?style=for-the-badge)](https://twitter.com/HossamMohsen77)
 
 </div>
 
-Software engineer from Egypt with a backend focus. I've been coding and building since I was 12. I work across backend, frontend, mobile and cloud, and I lead the teams around it. B.Sc. in Computer and Control Systems Engineering from Mansoura University, Excellent with Honors (2025). Open to software engineering roles anywhere, remote or onsite.
+Software engineer from Egypt with a backend focus, mostly in TypeScript and Node.js. I've been coding and building since I was 12. I also work across web, mobile and cloud, and lead the teams around them. B.Sc. in Computer and Control Systems Engineering from Mansoura University, Excellent with Honors (2025). Open to software engineering roles anywhere (remote or onsite), freelance work and mentoring.
 
 <div align="center">
 
-| **16+** | **5,000+** | **2,357** | **978** |
-|:---:|:---:|:---:|:---:|
-| production systems I built and shipped | users across the platforms I built | event tickets issued by my ticketing platform | verifiable certificates issued by my credential platform |
+**3,700+**&nbsp;competition&nbsp;participants · **4,100+**&nbsp;recruitment&nbsp;applications · **2,357**&nbsp;event&nbsp;tickets · **7,100+**&nbsp;npm&nbsp;downloads<br/>
+<sub>Numbers from systems I built, plus my npm package.</sub>
 
 </div>
 
-## Stack
+## What I'm doing now
 
-<div align="center">
+**[PopCors](https://popcors.com), Project Lead and Backend Developer (freelance, Jul 2024 to now).** Paid EdTech platform for students in the UAE and KSA, 900+ registered students. Run under [Elyra](https://github.com/ElyraTeam).
+- Leading a 4-person team and building the whole backend: Node.js, TypeScript, Express, Prisma and CockroachDB, with payments, DRM video and push notifications.
+- Made order creation idempotent and completion atomic, so retries and repeated payment callbacks do not duplicate orders.
+- 40 ms median API latency over about 164,000 requests (Oct and Nov 2026).
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,java,kotlin,dart,lua,c,cpp,cs,bash,html,css,nodejs,express,nextjs,react,django,spring,flutter,prisma,postgres,mysql,mongodb,docker,nginx,cloudflare,aws,githubactions,linux&perline=11" alt="Languages, frameworks, databases and infrastructure" />
+**Other freelance backend work (project-based, since May 2023).**
+- Food delivery platform, Egypt (since Dec 2026): building the promotional games module with NestJS, TypeORM and PostgreSQL, covered by 80+ Jest tests.
+- Hospital in Saudi Arabia (May 2023 to Jan 2024): built the therapy patient records backend, still used by hospital staff.
 
-</div>
+**[IEEE Young Professionals Egypt](https://ieeeypegypt.org/), Webmaster (Feb 2026 to now).** Volunteer.
+- Built a custom forms platform alone in 3 weeks (Express 5, MongoDB, Next.js), then added an admin dashboard and QR event ticketing.
+- Maintaining the organization's WordPress site.
 
-Also: WebSockets, OAuth2, LangChain, RAG, Zod, CockroachDB, Oracle Cloud.
+**[Elyra](https://github.com/ElyraTeam), Founder.** A small team I started. Besides PopCors, we run [ElyraGames](https://elyra.games/), a live Arabic multiplayer word game with 586 rooms created so far. I'm its backend developer.
 
-## What I do
+## Before that
 
-**Elyra, Founder.** A small team I started ([ElyraTeam](https://github.com/ElyraTeam)).
-- [PopCors](https://popcors.com): EdTech platform with 900+ active users in the UAE and KSA. I'm the project lead and sole backend developer: payments, video streaming, course management, and the move from Cordova to Flutter.
-- [ElyraGames](https://elyra.games/): realtime multiplayer games over WebSockets. 586+ rooms hosted, 32 completed games, 120+ players.
-- Mozakrtna: study app with YouTube playlist tracking and a points system.
+**[IEEE Mansoura](https://mansoura.ieee.org/), Webmaster (Nov 2022 to Oct 2026).** Volunteer. Built most of the branch's 16+ production systems and led 10+ volunteers on the rest.
+- IEEE Victoris competition platform, registration to judging: 3,700+ participants over 4 seasons.
+- OAuth2 identity for 483 volunteers, and a recruitment platform that handled 1,584 applicants.
+- Ticketing with Apple and Google Wallet passes and live WebSocket scanning: 2,357 tickets.
+- RAG eligibility checker (LangChain, Gemini) that screened 290 teams, and a platform that issued 978 verifiable certificates.
 
-**[IEEE Mansoura](https://mansoura.ieee.org/), Webmaster (2022 to 2026).** Led 10+ engineers and shipped 16+ systems ([ieeemansb](https://github.com/ieeemansb)).
-- OAuth2 identity for 483 volunteers across 13 committees.
-- Recruitment platform: 1,584 applicants, 262 interviews, 4 cycles.
-- Ticketing with Apple and Google Wallet passes and live scanning: 2,357 tickets.
-- IEEE Victoris, registration to judging: 3,700+ users over seasons 2 to 5.
-- RAG rule checker (LangChain, Gemini) for team eligibility. Credential platform: 978 certificates.
+**Mansoura University, Teaching Assistant (Oct 2025 to Jun 2026).** Led weekly labs for 7 courses, including data structures and algorithms, distributed systems and computer graphics. Wrote Python pipelines that matched scanned handwritten Arabic attendance sheets to class rosters, with weak matches reviewed by hand.
 
-**[IEEE Young Professionals Egypt](https://ieeeypegypt.org/), Webmaster (Feb 2026 to now).**
-- Run the organization's website, built on WordPress.
-- Maintain the technical systems behind it.
-
-**[CAT Reloaded](https://catreloaded.org/), Team Coordinator (2023 to 2024).** Mansoura University tech community.
-- Coordinated 17 circles (5 non-technical, 12 technical) with 700+ members.
-- Delivered 4 events with 1,960 registrations: OWASP x CAT Reloaded, CATalyst 1.0, CAT Scope 24 and Hello World 9.
-- Ran recruitment (1,084 applicants, 484 accepted) and revived the PodCAT podcast, which reached 28,891 views in its first year back.
-- Before that: Flutter Circle Head (led 40+ members, built a QR-based attendance system) and CAT App Project Manager.
-
-**Mansoura University, Teaching Assistant (Oct 2025 to Jun 2026).**
-- Led weekly labs for 3 courses: data structures and algorithms, computer graphics, digital control systems.
-- Built Python pipelines for handwritten Arabic attendance sheets (fuzzy name matching) and grade processing.
+**[CAT Reloaded](https://catreloaded.org/), Team Coordinator (Sep 2023 to Oct 2024).** Led a 700+ member student tech community through 4 events with 2,145 registrations.
+- Built the recruitment backend that replaced Google Forms: 4,100+ applications over 3 yearly cycles, two under later boards.
+- Revived the PodCAT podcast, which reached 28,891 views in its first year back.
+- Earlier, as Flutter Circle Head, mentored 40+ members and built the QR check-in system used at 11 events.
 
 ## Public work
 
-- [zod-express-validator](https://github.com/HossamMohsen7/zod-express-validator): my npm package that validates Express requests and responses with Zod schemas.
+- [zod-express-validator](https://github.com/HossamMohsen7/zod-express-validator): my npm package (7,100+ downloads) that validates Express requests and responses with Zod schemas. Used in production at PopCors.<br/>
   [![npm](https://img.shields.io/npm/v/zod-express-validator?style=flat-square&logo=npm&color=CB3837)](https://www.npmjs.com/package/zod-express-validator)
   [![weekly downloads](https://img.shields.io/npm/dw/zod-express-validator?style=flat-square&color=3fb950&label=downloads)](https://www.npmjs.com/package/zod-express-validator)
   [![stars](https://img.shields.io/github/stars/HossamMohsen7/zod-express-validator?style=flat-square&logo=github&color=58a6ff)](https://github.com/HossamMohsen7/zod-express-validator)
 - [express-typescript-template](https://github.com/HossamMohsen7/express-typescript-template): the Express and TypeScript backend template I start new projects from.
-- [ElyraGames backend](https://github.com/ElyraTeam/minigames-backend) and [web client](https://github.com/ElyraTeam/minigames-web): the realtime game server and frontend behind elyra.games.
-- [CashWise](https://github.com/CashWiseProject): graduation project (A+). I led a team of 10 across backend, AI and mobile: multi-wallet finance app with OCR receipts ([Receipt-OCR](https://github.com/CashWiseProject/Receipt-OCR)), voice input, an AI chatbot and WebSocket sync.
-- [ALLaM Challenge](https://github.com/Allam-Future-Makers): national finalist in Riyadh, with a Flutter app and a multimodal ReAct agent using RAG on SDAIA's Arabic LLM.
-- [Spectra Mappers](https://github.com/SpectraMappers) (NASA Space Apps 2024, Landsat data).
+- [ElyraGames backend](https://github.com/ElyraTeam/minigames-backend): the realtime Socket.IO game server behind elyra.games. Teammates built the [web client](https://github.com/ElyraTeam/minigames-web).
+- [CashWise](https://github.com/CashWiseProject): graduation project (A+), a personal finance app with receipt scanning and an AI chatbot. I led the team of 10 and built most of the backend.
+- [ALLaM Challenge](https://github.com/Allam-Future-Makers): national finalist in Riyadh with an Arabic assistant on SDAIA's LLM. I built the Flutter app, the Node.js backend and the FastAPI endpoints.
+- [Spectra Mappers](https://github.com/SpectraMappers/spectra-mappers-backend): Node.js backend for finding NASA Landsat data by location, from NASA Space Apps Cairo 2024.
+
+## Stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,nestjs,py,java,kotlin,dart,nextjs,react,flutter,prisma,postgres,mongodb,docker,nginx,aws,cloudflare,githubactions&perline=10" alt="TypeScript, JavaScript, Node.js, Express, NestJS, Python, Java, Kotlin, Dart, Next.js, React, Flutter, Prisma, PostgreSQL, MongoDB, Docker, NGINX, AWS, Cloudflare, GitHub Actions" />
+</p>
+
+Also: CockroachDB, Socket.IO, OAuth2, Zod, TypeORM, FastAPI, Django, LangChain, Jest, Sentry, PostHog, OpenTelemetry, Oracle Cloud.
+
+## Contributions
 
 <div align="center">
   <picture>
@@ -96,6 +91,6 @@ Also: WebSockets, OAuth2, LangChain, RAG, Zod, CockroachDB, Oracle Cloud.
 
 <div align="center">
 
-<sub>Reach me at <a href="mailto:hossam@hossamohsen.me">hossam@hossamohsen.me</a>, on <a href="https://linkedin.com/in/hossammohsen">LinkedIn</a> or <a href="https://twitter.com/HossamMohsen77">Twitter</a>.</sub>
+<sub>Reach me at <a href="mailto:hossam@hossamohsen.me">hossam@hossamohsen.me</a>, on <a href="https://linkedin.com/in/hossammohsen">LinkedIn</a> or <a href="https://twitter.com/HossamMohsen77">Twitter</a>. You can also <a href="https://www.buymeacoffee.com/hossammohsen">buy me a coffee</a>.</sub>
 
 </div>
